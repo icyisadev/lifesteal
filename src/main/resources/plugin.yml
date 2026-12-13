@@ -1,0 +1,30 @@
+name: lifesteal
+version: '${version}'
+main: com.icy.lifesteal.LifestealPlugin
+api-version: '1.21'
+author: Icy
+description: Lifesteal Plugin
+
+commands:
+  lifesteal:
+    description: Lifesteal commands
+    usage: /lifesteal <give|set|revive|withdraw|hearts|reload>
+    aliases: [ls]
+  withdraw:
+    description: Withdraw hearts into heart items
+    usage: /withdraw [amount]
+    permission: lifesteal.withdraw
+
+permissions:
+  lifesteal.admin:
+    description: Access to /lifesteal give, set, revive, hearts <player> and reload
+    default: op
+  lifesteal.withdraw:
+    description: Use /withdraw and /lifesteal withdraw
+    default: true
+  lifesteal.use:
+    description: Right-click a heart item to gain a heart
+    default: true
+  lifesteal.revivebeacon:
+    description: Right-click a revive beacon to revive a deathbanned player
+    default: true

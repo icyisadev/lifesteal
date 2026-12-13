@@ -1,0 +1,81 @@
+# ======================================================
+#                 Lifesteal - by Icy
+# ======================================================
+# Colors: legacy codes (&c, &l, ...) and hex (&#FF4545)
+
+# How punishing deaths are:
+#   easy   - you only lose a heart when killed by a player
+#   normal - every death costs 1 heart
+#   hard   - every death costs 2 hearts; fall damage, the Ender Dragon
+#            and the Wither cost 3
+# One heart item drops for each heart lost.
+mode: normal
+
+# Hearts a player starts with on first join
+start-hearts: 10
+
+# The most hearts a player can have (heart items can't go above this)
+max-hearts: 20
+
+# Hearts a player comes back with after their deathban ends (or /lifesteal revive)
+revive-hearts: 5
+
+# Replaces "gaiasmp.lol" on the bottom line of the heart item
+server-address: "gaiasmp.lol"
+
+withdraw:
+  # Enable or disable /withdraw and /lifesteal withdraw
+  enabled: true
+
+# Crafting for the heart and the revive beacon (recipes are in craft.yml).
+# false = neither item can be crafted.
+craftables: true
+
+# How long a player is banned when they lose their last heart.
+# A player gets the first entry they have the permission for:
+#   lifesteal.deathban.<name>   (e.g. lifesteal.deathban.warrior)
+# "default" is used when they have none of the others.
+# Units: s, m, h, d, w (combine like 1d12h). Use "permanent" for a permanent ban.
+deathban:
+  warrior: 2h
+  week: 1w
+  default: 24h
+
+messages:
+  prefix: "&#FF4545&lLIFESTEAL &8» "
+  no-permission: "&cYou don't have permission to do that."
+  players-only: "&cOnly players can use this command."
+  player-not-found: "&cPlayer &f%player% &cwas not found."
+  invalid-number: "&c%input% is not a valid number."
+  withdraw-disabled: "&cWithdrawing hearts is disabled."
+  withdraw-usage: "&cUsage: /withdraw <amount>"
+  withdraw-keep-one: "&cYou must keep at least &f1 &cheart. You can withdraw up to &f%max%&c."
+  withdraw-success: "&fYou withdrew &c%amount% &fheart(s). You now have &c%hearts% &fheart(s)."
+  heart-used: "&fYou gained a &cheart&f! You now have &c%hearts% &fheart(s)."
+  heart-max: "&cYou already have the maximum of &f%max% &chearts."
+  heart-lost: "&cYou lost &f%lost% &cheart(s)! You now have &f%hearts% &cheart(s)."
+  eliminated-broadcast: "&c%player% &fran out of hearts and was deathbanned for &c%duration%&f."
+  give-success: "&fGave &c%amount%x %item% &fto &c%player%&f."
+  give-unknown-item: "&cUnknown item &f%item%&c. Items: heart, revive_beacon"
+  set-success: "&fSet &c%player%&f's hearts to &c%hearts%&f."
+  revive-success: "&fRevived &c%player% &fwith &c%hearts% &fhearts."
+  revive-not-banned: "&c%player% is not deathbanned."
+  hearts-self: "&fYou have &c%hearts% &fheart(s)."
+  hearts-other: "&c%player% &fhas &c%hearts% &fheart(s)."
+  reloaded: "&aconfig.yml and craft.yml reloaded."
+  revive-beacon-nobody: "&fNobody is deathbanned right now."
+  revive-beacon-not-banned: "&c%player% is no longer deathbanned."
+  revive-beacon-missing: "&cYou need a revive beacon in your inventory."
+  revive-beacon-broadcast: "&#60DFFF%reviver% &fused a &#60DFFF&lREVIVE BEACON &fon &#60DFFF%player%&f! They're back with &c%hearts% &fhearts."
+  ban-screen: |-
+    &#FF4545&lLIFESTEAL
+
+    &cYou ran out of hearts!
+    &fYou are deathbanned for &c%remaining%&f.
+
+    &fYou'll return with &c%revive% &fhearts.
+  ban-screen-permanent: |-
+    &#FF4545&lLIFESTEAL
+
+    &cYou ran out of hearts!
+    &fYou are permanently deathbanned.

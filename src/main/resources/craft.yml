@@ -1,0 +1,36 @@
+# ======================================================
+#            Lifesteal - Craftable Items
+# ======================================================
+# Turn ALL of these off at once with "craftables: false" in config.yml.
+#
+# shape:       1 to 3 rows, each row the same length (max 3 characters).
+#              A space means "empty slot". A recipe with fewer than 3 rows
+#              can be crafted in any row of the crafting table.
+# ingredients: each letter used in the shape -> a material name
+#              (https://jd.papermc.io/paper/1.21.11/org/bukkit/Material.html)
+# amount:      how many of the item one craft gives
+#
+# Run /lifesteal reload after editing.
+
+heart:
+  enabled: true
+  amount: 1
+  shape:
+    - "DND"
+    - "ESE"
+    - "DND"
+  ingredients:
+    D: DIAMOND_BLOCK
+    N: NETHERITE_INGOT
+    E: ENCHANTED_GOLDEN_APPLE
+    S: NETHER_STAR
+
+revive-beacon:
+  enabled: true
+  amount: 1
+  shape:
+    - "ABE"
+  ingredients:
+    A: AMETHYST_SHARD
+    B: BEACON
+    E: ENCHANTED_GOLDEN_APPLE
