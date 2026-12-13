@@ -11,7 +11,7 @@
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
 ![Version](https://img.shields.io/badge/version-1.2.0-FF4545?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)
-![Price](https://img.shields.io/badge/price-25%20free-60DFFF?style=for-the-badge)
+![Price](https://img.shields.io/badge/price-%20free-60DFFF?style=for-the-badge)
 
 </div>
 
